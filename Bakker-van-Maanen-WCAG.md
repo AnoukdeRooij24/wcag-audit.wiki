@@ -44,6 +44,12 @@ Dit zou opgelost kunnen worden door:
 
 Het contrast van het lichtgroen en wit is te laag. Dit zou opgelost kunnen worden door het groen wat donkerder te maken of de witte tekst te veranderen naar zwart of donker groen.
 
+***
+### Heading elements are not in a sequentially-descending order
+![image](https://github.com/user-attachments/assets/8956f5b3-816c-48ef-ad44-08befed7b3dc)
+
+
+
 
 
  
