@@ -34,6 +34,17 @@ Dit zou opgelost kunnen worden door:
 
 `<a href="https://LINK"> NAAM VAN DE LINK</a>`
 
+***
+### No form fields have multiple labels
+![image](https://github.com/user-attachments/assets/10c2a29c-d227-4794-884b-6421d76dde7c)
+
+***
+### Background and foreground colors do not have a sufficient contrast ratio.
+![image](https://github.com/user-attachments/assets/77fb9cc5-c26d-42e6-84d4-08a063bae25e)
+
+Het contrast van het lichtgroen en wit is te laag. Dit zou opgelost kunnen worden door het groen wat donkerder te maken of de witte tekst te veranderen naar zwart of donker groen.
+
+
 
  
 
